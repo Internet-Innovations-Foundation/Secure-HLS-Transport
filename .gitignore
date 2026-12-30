@@ -1,0 +1,33 @@
+# Gradle, Kotlin and Android build outputs
+.gradle/
+.kotlin/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+local.properties
+/gradle-[0-9]*/
+
+# Android Studio and local tools
+.idea/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+
+# Signing and local configuration
+*.jks
+*.keystore
+*.p12
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# Packaged artifacts
+*.apk
+*.aab
+*.aar
+*.apks
+/*-source.zip
+/gradle-*-bin.zip

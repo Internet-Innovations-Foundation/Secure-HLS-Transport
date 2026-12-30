@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Exo HLS</string>
+    <string name="playlist_url">Playlist URL</string>
+    <string name="key_instructions">Enter one URI and Base64 key per line, separated by a space. Leave blank for standard HLS.</string>
+    <string name="key_hint">Base64 key</string>
+    <string name="play">Play</string>
+    <string name="stop">Stop</string>
+    <string name="ready">Ready</string>
+    <string name="buffering">Buffering…</string>
+    <string name="playing">Playing</string>
+    <string name="stream_ended">Stream ended</string>
+    <string name="stopped">Stopped</string>
+    <string name="invalid_url">Enter an HTTPS playlist URL.</string>
+    <string name="invalid_key">Use a unique URI for each key. Each Base64 key must decode to 16 bytes.</string>
+    <string name="standard_hls">Standard HLS</string>
+    <string name="local_key">Local key: %1$s</string>
+    <string name="requesting_key">Requesting key: %1$s</string>
+</resources>
